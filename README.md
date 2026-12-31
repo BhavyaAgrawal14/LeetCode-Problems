@@ -167,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/BhavyaAgrawal14/LeetCode-Problems/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/BhavyaAgrawal14/LeetCode-Problems/tree/master/2076-process-restricted-friend-requests) |
 | [2685-count-the-number-of-complete-components](https://github.com/BhavyaAgrawal14/LeetCode-Problems/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/BhavyaAgrawal14/LeetCode-Problems/tree/master/3310-remove-methods-from-project) |
